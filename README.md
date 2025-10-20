@@ -149,6 +149,7 @@ scikit-image    # for HOG
 **Mohammad Ziaee** — Computer Engineer | AI & Data Science  
 📧 moha2012zia@gmail.com  
 🔗 https://github.com/ziaee-mohammad
+👉 Instagram: [@ziaee_mohammad](https://www.instagram.com/ziaee_mohammad/)
 
 ---
 
